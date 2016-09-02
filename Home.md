@@ -8,6 +8,7 @@ Welcome to the DICE Optimisation front end wiki!
 * [Introduction](#introduction)
 * [[Prerequisites|Prerequisites]]
 * [[Installation|Installation]]
+* [[Input Files|Input Files]]
 * [[Getting Started|Getting Started]]
 * [[Change Log|Change Log]]
 
