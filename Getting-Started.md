@@ -4,8 +4,9 @@ This page provides a walkthrough to get started using the DICE Optimisation tool
 ## Installation
 
 First of all, you should install both this [[front end|Installation]]
-and the associated [back end](https://github.com/dice-project/DICE-Optimisation-Back-End).
-Both should be [[configured|Configuration]], according to the directions available
+and the associated
+[back end](https://github.com/dice-project/DICE-Optimisation-Back-End).
+Both should be configured according to the directions available
 in the respective wikis.
 
 
