@@ -154,17 +154,20 @@ private cloud problems.
 
     {
       "large": {
-        "core": 1,
-        "memory": 1,
+        "core": 2,
+        "cost": 0.40,
+        "memory": 2,
         "provider": "inHouse"
       },
       "medium": {
-        "core": 2,
-        "memory": 2,
+        "core": 1,
+        "cost": 0.22,
+        "memory": 1,
         "provider": "inHouse"
       },
       "xlarge": {
         "core": 4,
+        "cost": 0.75,
         "memory": 4,
         "provider": "inHouse"
       }
@@ -175,6 +178,8 @@ amount of RAM (`memory`) needed for each type of virtual machine.
 Such information is not provided by the user in public
 cloud scenarios, since the back end has an embedded database
 with data for the instances offered by the major providers.
+Further, this file provides the `cost` for running one such
+virtual machine for a time unit.
 
 
 ### Private Cloud Parameters
