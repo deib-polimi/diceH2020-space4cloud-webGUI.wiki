@@ -90,8 +90,7 @@ profiles obtained on different Amazon EC2 instances.
         "d": 3600000,
         "hlow": 7,
         "hup": 10,
-        "id": "R1",
-        "job_penalty": 35,
+        "penalty": 35,
         "m": 2,
         "think": 10000,
         "v": 1
@@ -100,8 +99,7 @@ profiles obtained on different Amazon EC2 instances.
         "d": 3600000,
         "hlow": 7,
         "hup": 10,
-        "id": "R2",
-        "job_penalty": 28,
+        "penalty": 28,
         "m": 4,
         "think": 10000,
         "v": 2
