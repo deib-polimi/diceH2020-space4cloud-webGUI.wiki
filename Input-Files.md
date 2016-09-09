@@ -180,13 +180,13 @@ with data for the instances offered by the major providers.
 ### Private Cloud Parameters
 
     {
-      "E": 0.1789,
-      "M": 16,
-      "N": 7,
-      "V": 8
+      "e": 0.1789,
+      "m": 16,
+      "n": 7,
+      "v": 8
     }
 
 This file lists the parameters characterizing the homogeneous nodes
 that compose the physical cluster: in particular, the example cluster
-features `N` homogeneous nodes with `V` CPUs, `M` GB RAM,
-and an hourly cost `E`.
+features `n` homogeneous nodes with `v` CPUs, `m` GB RAM,
+and an hourly cost `e`.
