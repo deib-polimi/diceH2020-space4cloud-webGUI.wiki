@@ -42,7 +42,7 @@ occur, for instance when a batch of optimisations completes.
 ## Running the Front End
 
 Create a folder to host the web service, copy over the
-relocatable jar file you [built](#building),
+relocatable jar file you downloaded,
 and add a property file, as explained in
 [Configuration](#configuration).
 As soon as your configuration is in place, you can launch the
