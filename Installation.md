@@ -1,11 +1,13 @@
-## Building
+This page provides installation instruction for the D-SPACE4Cloud front end.
 
-The first step is to download the D-SPACE4Cloud front end source code,
-either cloning the repository or fetching one of the
-[Releases](https://github.com/dice-project/DICE-Optimisation-Front-End/releases).
-In the latter case, extract the downloaded archive.
-Now move to the main project folder and run `mvn package`.
-Under `target/` you will find the relocatable jar file.
+
+## Downloading the Binary
+
+In order to download a D-SPACE4Cloud front end pre-built binary,
+look for the latest release in the
+[Releases](https://github.com/dice-project/DICE-Optimisation-Front-End/releases)
+page.
+There you will find a relocatable jar file ready for download.
 
 
 ## Configuration
