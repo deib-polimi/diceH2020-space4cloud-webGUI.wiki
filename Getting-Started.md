@@ -16,7 +16,7 @@ In order to run the optimisation algorithms you need the relevant data files.
 Refer to the [[Input Files|Input Files]] page for guidance.
 
 
-![Web GUI, main page](../blob/master/doc/GUI_1.png?raw=true)
+![Web GUI, main page](../blob/master/doc/main.png?raw=true)
 **Figure 1:** Web GUI, main page
 
 ## Usage
@@ -35,7 +35,7 @@ possible alternatives, each provided with an explanation of the
 relevant scenario.
 Figure 2 shows, e.g., the alternatives available for public cloud analyses.
 
-![Web GUI, public cloud scenarios](../blob/master/doc/GUI_3.png?raw=true)
+![Web GUI, public cloud scenarios](../blob/master/doc/public-scenarios.png?raw=true)
 **Figure 2:** Public cloud scenarios
 
 After choosing the analysis of interest, you will be prompted to provide
@@ -52,8 +52,8 @@ In addition to this data, there are icons to retrieve the input files
 and the results, as well as to discard a record or to restart
 an experiment.
 
-![Web GUI, data input](../blob/master/doc/GUI_5.png?raw=true)
+![Web GUI, data input](../blob/master/doc/submission-page.png?raw=true)
 **Figure 3:** Data input
 
-![Web GUI, results page](../blob/master/doc/GUI_8.png?raw=true)
+![Web GUI, results page](../blob/master/doc/results-page.png?raw=true)
 **Figure 4:** Results page
