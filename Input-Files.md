@@ -106,7 +106,7 @@ profiles obtained on different Amazon EC2 instances.
       }
     }
 
-This listing contains parameters characterizing each application
+This listing contains parameters characterising each application
 class, specifically those related to QoS.
 In the example JSON you can read the deadline `d`, the penalty
 associated to the rejection of one job, the expected (`hup`)
@@ -191,7 +191,7 @@ virtual machine for a time unit.
       "v": 8
     }
 
-This file lists the parameters characterizing the homogeneous nodes
+This file lists the parameters characterising the homogeneous nodes
 that compose the physical cluster: in particular, the example cluster
 features `n` homogeneous nodes with `v` CPUs, `m` GB RAM,
 and an hourly cost `e`.
