@@ -114,6 +114,13 @@ and minimal (`hlow`) required concurrency level, in addition
 to the requirements in terms of CPUs (`v`) and RAM (`m`) of each container.
 
 
+### Replayer Files
+
+When using JMT as underlying simulation engine, you should also
+provide text files containing lists of task durations, one for
+mappers and one for reducers.
+
+
 ## Public Cloud
 
     {
