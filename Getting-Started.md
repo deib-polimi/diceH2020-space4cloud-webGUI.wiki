@@ -62,3 +62,179 @@ an experiment.
 
 ![Web GUI, results page](https://github.com/dice-project/DICE-Optimisation-Front-End/blob/master/doc/results-page.png?raw=true)
 **Figure 4:** Results page
+
+
+## Example
+
+An example set of input files is provided within this repository, inside the
+`doc` folder.
+It is a small application that should be optimised in a private cloud
+with admission control.
+The following is the main JSON file, including all the needed contributes:
+
+    {
+      "id": "example",
+      "mapJobProfile": {
+        "WC": {
+          "inHouse": {
+            "large": {
+              "cm": 8,
+              "cr": 8,
+              "mavg": 30279,
+              "mmax": 89420,
+              "nm": 15,
+              "nr": 20,
+              "ravg": 1408,
+              "rmax": 4367,
+              "sh1max": 0,
+              "shtypmax": 2873,
+              "shtypavg": 829
+            },
+            "medium": {
+              "cm": 4,
+              "cr": 4,
+              "mavg": 21682,
+              "mmax": 63076,
+              "nm": 15,
+              "nr": 20,
+              "ravg": 2631,
+              "rmax": 8322,
+              "sh1max": 0,
+              "shtypmax": 8571,
+              "shtypavg": 1988
+            }
+          }
+        }
+      },
+      "mapClassParameters": {
+        "WC": {
+          "penalty": 13,
+          "think": 10000,
+          "m": 1,
+          "v": 1,
+          "hlow": 8,
+          "hup": 10,
+          "d": 600000
+        }
+      },
+      "privateCloudParameters": {
+        "n": 10,
+        "e": 1.492,
+        "v": 12,
+        "m": 64
+      },
+      "mapVMConfigurations": {
+        "large": {
+          "core": 4,
+          "memory": 4,
+          "provider": "inHouse",
+          "cost": 0.45
+        },
+        "medium": {
+          "core": 2,
+          "memory": 2,
+          "provider": "inHouse",
+          "cost": 0.256
+        }
+      }
+    }
+**Listing 1:** Example input JSON
+
+The input file in Listing 1 features one application class, WC,
+that should support ten concurrent users.
+The application has two alternative profiles, depending on the
+VM instance type that hosts it.
+Such alternative VMs are described in the map of VM configurations.
+Furthermore, the input file defines the parameters relevant
+to QoS constraints and the composition of the in house cluster.
+
+In order to run the example, download the content of the
+[`example/input`](https://github.com/dice-project/DICE-Optimisation-Front-End/tree/master/doc/example/input)
+directory available inside `doc`.
+Then, from the home page (Figure 1), select "Private Cloud Analysis"
+and "Admission Control".
+As shown in Figure 3, point the browser to the location where you
+downloaded the example input files and submit the optimisation.
+The instance will populate the results page right after submission and
+after a short wait it will show as completed, with a green tick.
+You can, at this point, download the solution JSON, shown in Listing 2.
+
+    {
+      "cost": 1.792,
+      "evaluated": true,
+      "id": "example",
+      "lstPhases": [
+        {
+          "duration": 66402,
+          "id": "INIT_SOLUTION"
+        },
+        {
+          "duration": 821352,
+          "id": "OPTIMIZATION"
+        }
+      ],
+      "lstSolutions": [
+        {
+          "changed": true,
+          "cost": 1.792,
+          "deltaBar": 0.256,
+          "duration": 532005.4200542,
+          "error": false,
+          "feasible": true,
+          "job": {
+            "d": 600000.0,
+            "hlow": 8,
+            "hup": 10,
+            "id": "WC",
+            "job_penalty": 13.0,
+            "m": 1.0,
+            "think": 10000.0,
+            "v": 1.0
+          },
+          "numCores": 2.0,
+          "numOnDemandVM": 7,
+          "numReservedVM": 0,
+          "numSpotVM": 0,
+          "numberContainers": 14,
+          "numberUsers": 10,
+          "numberVM": 7,
+          "parentID": "example",
+          "pos": 0,
+          "profile": {
+            "cm": 4,
+            "cr": 4,
+            "mavg": 21682.0,
+            "mmax": 63076.0,
+            "nm": 15,
+            "nr": 20,
+            "ravg": 2631.0,
+            "rmax": 8322.0,
+            "sh1max": 0.0,
+            "shtypavg": 1988.0,
+            "shtypmax": 8571.0
+          },
+          "rhoBar": 0.0,
+          "sigmaBar": 0.0,
+          "typeVMselected": {
+            "eta": 0.0,
+            "id": "medium",
+            "r": 0
+          }
+        }
+      ],
+      "privateCloudParameters": {
+        "e": 1.492,
+        "m": 64.0,
+        "n": 10,
+        "v": 12.0
+      }
+    }
+**Listing 2:** Example solution JSON
+
+The solution JSON in Listing 2 reports only the parameters for the chosen
+instance type, both in terms of VM configuration and if job profile.
+The `"cost"` field shows the overall hourly cost of the solution,
+`"lstPhases"` collects the durations in milliseconds of the phases
+of the optimisation procedure, whilst `"lstSolutions"` lists
+the final simulated `"duration"` and the number of VMs needed to
+support the workload, saved in the field `"numberVM"`.
